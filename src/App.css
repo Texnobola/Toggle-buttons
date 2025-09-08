@@ -1,38 +1,62 @@
-.App {
-  text-align: center;
+.navbar {
+  position: relative;
+    display: flex;
+    background-color: lightblue;
+    width: 100%;
+    height: 60px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.logo{
+    border-radius: 50%;
+    height: 40px;
+    margin: auto 20px;
+    width: 40px;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.logotext_image{
+    height: 40px;
+    margin: auto 10px;
+    width: auto;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    vertical-align: middle;
+    text-align: center;
+    object-fit: contain;
+    object-position: center;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.toggle_button {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  border-radius: 25px;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  margin-left: 900px;
+  margin-top: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.dark-theme {
+  background-color: #121212;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.translate {
+  position: absolute;
+  right: 250px;
+  top: 15px;
+  font-size: 16px;
+  cursor: pointer;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.translate2 {
+  position: absolute;
+  right: 200px;
+  top: 15px;
+  font-size: 16px;
+  cursor: pointer;
 }
